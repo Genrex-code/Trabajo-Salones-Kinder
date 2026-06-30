@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Asignación de Salones</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="container">
+        
+        <!-- ==========================================
+             PASO 1: PANTALLA DE INICIO (El mensajito)
+        =========================================== -->
+        <section id="pantalla-inicio">
+            <div class="bienvenida-container">
+                <h1 class="mensaje-inspirador">
+                    "Hoy no solo eliges un salón; eliges el lugar donde crecerán sueños, se descubrirán talentos y se crearán recuerdos que acompañarán a tus alumnos toda la vida."
+                </h1>
+                <!-- El botón para entrar al mecanismo :3 -->
+                <button id="btn-entrar" class="btn-primario">Descubrir mi salón</button>
+            </div>
+        </section>
+
+        <!-- ==========================================
+             PASO 2: PANTALLA DE OPCIONES (Las 4 maestras)
+        =========================================== -->
+        <section id="pantalla-opciones" class="oculto">
+            <h2>Selecciona tu nombre:</h2>
+            
+            <!-- Tu cuadrícula 2x2 -->
+            <div id="grid-maestros" class="maestros-grid">
+                <!-- Los botones de Yunuen, Laura, Alicia y Miriam entrarán aquí por JS -->
+            </div>
+        </section>
+
+        <!-- ==========================================
+             PASO 3: PANTALLA DE REVELACIÓN (El destino)
+        =========================================== -->
+        <section id="pantalla-revelacion" class="oculto">
+            <div class="tarjeta-revelacion">
+                <h2 id="rev-nombre">Nombre de la Maestra</h2>
+                <div class="salon-container">
+                    <span>Tu salón es:</span>
+                    <h3 id="rev-salon" class="salon-destacado">Salón</h3>
+                </div>
+                <p id="rev-mensaje" class="mensaje-bonito">Mensaje especial.</p>
+                
+                <button id="btn-volver" class="btn-secundario">Volver a las opciones</button>
+            </div>
+        </section>
+
+        <!-- Tu firma de autor -->
+        <footer class="marca-mia">
+            <p>inviten la coca 🍞</p>
+        </footer>
+
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
